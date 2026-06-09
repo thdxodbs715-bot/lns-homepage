@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>L&S INTERNATIONAL CO., LTD.</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Noto Sans KR', sans-serif;
+    color:#333;
+    line-height:1.6;
+    background:#fff;
+}
+
+header{
+    background:#fff;
+    border-bottom:1px solid #eee;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.nav{
+    max-width:1200px;
+    margin:auto;
+    padding:15px 20px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:24px;
+    font-weight:bold;
+    color:#e85d93;
+}
+
+nav a{
+    margin-left:20px;
+    text-decoration:none;
+    color:#333;
+    font-weight:500;
+}
+
+.hero{
+    background:linear-gradient(135deg,#ffe6ef,#ffffff);
+    text-align:center;
+    padding:120px 20px;
+}
+
+.hero h1{
+    font-size:48px;
+    color:#e85d93;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:22px;
+    margin-bottom:30px;
+}
+
+.btn{
+    display:inline-block;
+    background:#e85d93;
+    color:#fff;
+    text-decoration:none;
+    padding:14px 30px;
+    border-radius:30px;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#d14880;
+}
+
+section{
+    max-width:1200px;
+    margin:auto;
+    padding:80px 20px;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.section-title h2{
+    font-size:36px;
+    color:#e85d93;
+}
+
+.about{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:40px;
+}
+
+.card{
+    background:#fff8fb;
+    padding:30px;
+    border-radius:15px;
+}
+
+.products{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.product{
+    background:#fff;
+    border:1px solid #eee;
+    border-radius:15px;
+    padding:30px;
+    text-align:center;
+}
+
+.product h3{
+    color:#e85d93;
+    margin-bottom:15px;
+}
+
+.contact{
+    background:#fff8fb;
+    border-radius:20px;
+    padding:40px;
+    text-align:center;
+}
+
+.contact p{
+    margin:10px 0;
+}
+
+footer{
+    background:#e85d93;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+@media(max-width:768px){
+
+    .hero h1{
+        font-size:34px;
+    }
+
+    .hero p{
+        font-size:18px;
+    }
+
+    .about{
+        grid-template-columns:1fr;
+    }
+
+    nav{
+        display:none;
+    }
+}
+</style>
+</head>
+<body>
+
+<header>
+    <div class="nav">
+        <div class="logo">L&S INTERNATIONAL</div>
+
+        <nav>
+            <a href="#about">회사소개</a>
+            <a href="#products">제품소개</a>
+            <a href="#contact">문의하기</a>
+        </nav>
+    </div>
+</header>
+
+<section class="hero">
+    <h1>L&S INTERNATIONAL</h1>
+    <p>일본 수입 부자재 · 수입 리본 전문 기업</p>
+
+    <a href="http://smartstore.naver.com/sewingstart"
+       class="btn"
+       target="_blank">
+       스마트스토어 방문하기
+    </a>
+</section>
+
+<section id="about">
+    <div class="section-title">
+        <h2>회사소개</h2>
+    </div>
+
+    <div class="about">
+
+        <div class="card">
+            <h3>(주)엘엔에스인터내셔날</h3>
+            <p>
+                일본 수입 부자재 및 리본 전문 유통 기업으로,
+                다양한 고품질 의류 및 봉제 부자재를
+                국내 시장에 공급하고 있습니다.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>주요 취급 브랜드</h3>
+            <p>
+                • SUN GRIP (썬그립)<br>
+                • CLOVER (크로바)<br>
+                • PRYM (프림)<br>
+                • SHINDO (신도)
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section id="products">
+
+    <div class="section-title">
+        <h2>제품소개</h2>
+    </div>
+
+    <div class="products">
+
+        <div class="product">
+            <h3>SUN GRIP</h3>
+            <p>
+                일본산 플라스틱 스냅 단추
+            </p>
+        </div>
+
+        <div class="product">
+            <h3>CLOVER</h3>
+            <p>
+                봉제 및 수예용 부자재
+            </p>
+        </div>
+
+        <div class="product">
+            <h3>PRYM</h3>
+            <p>
+                독일 프리미엄 봉제 부자재
+            </p>
+        </div>
+
+        <div class="product">
+            <h3>SHINDO</h3>
+            <p>
+                일본 프리미엄 리본 컬렉션
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<section id="contact">
+
+    <div class="section-title">
+        <h2>문의하기</h2>
+    </div>
+
+    <div class="contact">
+
+        <p><strong>회사명</strong></p>
+        <p>(주)엘엔에스인터내셔날</p>
+
+        <br>
+
+        <p><strong>전화</strong></p>
+        <p>+82-2-2269-2472</p>
+
+        <br>
+
+        <p><strong>주소</strong></p>
+        <p>
+            서울 종로구 종로41길 33<br>
+            서호빌딩 3층
+        </p>
+
+        <br>
+
+        <a href="http://smartstore.naver.com/sewingstart"
+           class="btn"
+           target="_blank">
+           스마트스토어 바로가기
+        </a>
+
+    </div>
+
+</section>
+
+<footer>
+    © 2026 L&S INTERNATIONAL CO., LTD.
+</footer>
+
+</body>
+</html>
